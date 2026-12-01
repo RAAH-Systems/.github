@@ -1,13 +1,10 @@
-<!--
-  SETUP: replace every YOUR_ORG below with your GitHub organization name (exact, case-sensitive).
-  Images load from: https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/
--->
+<!-- SETUP: replace every YOUR_ORG with your exact GitHub organization name. Repo must be public and named ".github". -->
 
 <img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/hero.svg" width="100%" alt="RAAH Systems - Engineering Intelligent Software, Scalable SaaS and Applied AI" />
 
 <p align="center">
   <a href="https://tijaratai.com"><img src="https://img.shields.io/badge/🚀%20Tijarat%20AI-Visit-F59E0B?style=for-the-badge" /></a>
-  <a href="mailto:info@raahsystems.com"><img src="https://img.shields.io/badge/Contact-info@raahsystems.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:info@raahsystems.com"><img src="https://img.shields.io/badge/Contact-info@raahsystems.com-10B981?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ## 🚀 About Us
@@ -20,7 +17,7 @@ Driven by a four-founder engineering and product leadership team, we bridge the 
 
 ## 💡 What We Build
 
-<img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/pillars.svg" width="100%" alt="What we build: Applied AI, Modular SaaS, Enterprise Backend, Product-First UI/UX" />
+<img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/pipeline.svg" width="100%" alt="The RAAH pipeline from data to impact" />
 
 - 🤖 **Applied AI & Intelligent Agents:** custom LLM integrations, predictive analytics, automated workflows, and domain-specific AI assistants.
 - ☁️ **Modular SaaS Ecosystems:** multi-tenant cloud applications engineered for high availability, seamless modularity, and rapid business adoption.
@@ -31,7 +28,7 @@ Driven by a four-founder engineering and product leadership team, we bridge the 
 
 ## 🌟 Flagship Ecosystem
 
-<a href="https://tijaratai.com"><img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/flagship.svg" width="100%" alt="Tijarat AI - modular business operating system" /></a>
+<a href="https://tijaratai.com"><img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/flagship.svg" width="100%" alt="Tijarat AI modules" /></a>
 
 Our primary SaaS product, **[Tijarat AI](https://tijaratai.com/)**, is an all-in-one modular business operating system designed for modern commerce and retail enterprises.
 
@@ -41,8 +38,6 @@ Our primary SaaS product, **[Tijarat AI](https://tijaratai.com/)**, is an all-in
 ---
 
 ## 🛠️ Core Tech Stack
-
-<img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/stack.svg" width="100%" alt="Technology stack" />
 
 | Area | Technologies |
 |---|---|
@@ -59,12 +54,7 @@ Our primary SaaS product, **[Tijarat AI](https://tijaratai.com/)**, is an all-in
 
 ## 🧭 Engineering Principles
 
-| | |
-|---|---|
-| 🏛️ **Architecture First** | Every product starts with clean data models, scalable APIs, and security by design. |
-| 🎯 **Practical AI** | We build AI that solves real operational bottlenecks, not just wrappers. |
-| 🧩 **Modularity** | Systems should grow with the business, allowing features to plug in seamlessly. |
-| ✨ **Simplicity in UX** | Powerful backend complexity hidden behind an effortless user interface. |
+<img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/principles.svg" width="100%" alt="Engineering principles" />
 
 ---
 
@@ -73,6 +63,4 @@ Our primary SaaS product, **[Tijarat AI](https://tijaratai.com/)**, is an all-in
 - 🏢 **Organization:** RAAH Systems (Pvt.) Limited
 - 📧 **Inquiries & Collaborations:** [info@raahsystems.com](mailto:info@raahsystems.com)
 
-<img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/status.svg" width="100%" alt="Stealth mode, active product development, web portal launching soon" />
-
-<img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/footer.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/footer.svg" width="100%" alt="Stealth mode, active product development, portal launching soon" />
