@@ -1,6 +1,6 @@
 <!-- SETUP: replace every YOUR_ORG with your exact GitHub organization name. Repo must be public and named ".github". -->
 
-<img src="https://raw.githubusercontent.com/YOUR_ORG/.github/main/profile/assets/hero.svg" width="100%" alt="RAAH Systems - Engineering Intelligent Software, Scalable SaaS and Applied AI" />
+<img src="https://raw.githubusercontent.com/RAAH-Systems/.github/main/profile/assets/hero.svg" width="100%" alt="RAAH Systems - Engineering Intelligent Software, Scalable SaaS and Applied AI" />
 
 <p align="center">
   <a href="https://tijaratai.com"><img src="https://img.shields.io/badge/🚀%20Tijarat%20AI-Visit-F59E0B?style=for-the-badge" /></a>
